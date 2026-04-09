@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat em tempo real</title>
+  <link rel="stylesheet" href="./styles/style.css" />
+</head>
+<body>
+  <section class="page-box">
+    <div class="page-header">
+      <h2>Chat em tempo real</h2>
+      <button id="themeToggle" class="theme-btn">🌙</button>
+    </div>
+    <div class="chat-card">
+      <div class="chat-top">
+        <input id="room" placeholder="Sala (ex: live-geral)" value="live-geral" />
+        <button id="entrarRoom">Entrar</button>
+      </div>
+      <div id="viewers" class="viewers-box">Pessoas na sala: 0</div>
+      <div id="chatMensagens" class="chat-mensagens"></div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatTexto" placeholder="Digite sua mensagem" required />
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="http://localhost:3001/socket.io/socket.io.js"></script>
+  <script type="module" src="./scripts/chat.js"></script>
+</body>
+</html>

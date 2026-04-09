@@ -1,0 +1,29 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mensagens privadas</title>
+  <link rel="stylesheet" href="./styles/style.css" />
+</head>
+<body>
+  <section class="page-box">
+    <div class="page-header">
+      <h2>Mensagens privadas</h2>
+      <button id="themeToggle" class="theme-btn">🌙</button>
+    </div>
+
+    <form id="mensagemForm" class="card">
+      <input type="text" id="destinoId" placeholder="ID do usuário destino" required />
+      <input type="text" id="textoMensagem" placeholder="Digite sua mensagem" required />
+      <button type="submit">Enviar mensagem</button>
+      <p id="msgPrivada"></p>
+    </form>
+
+    <div id="listaMensagens" class="lista-usuarios"></div>
+  </section>
+
+  <script src="http://localhost:3001/socket.io/socket.io.js"></script>
+  <script type="module" src="./scripts/mensagens.js"></script>
+</body>
+</html>

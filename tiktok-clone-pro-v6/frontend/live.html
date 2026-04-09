@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live fake</title>
+  <link rel="stylesheet" href="./styles/style.css" />
+</head>
+<body>
+  <section class="page-box">
+    <div class="page-header">
+      <h2>Lives</h2>
+      <button id="themeToggle" class="theme-btn">🌙</button>
+    </div>
+    <form id="liveForm" class="card">
+      <input type="text" id="tituloLive" placeholder="Título da live" required />
+      <button type="submit">Criar live fake</button>
+      <p id="liveMsg"></p>
+    </form>
+
+    <div id="lives" class="lista-usuarios"></div>
+  </section>
+
+  <script type="module" src="./scripts/live.js"></script>
+</body>
+</html>

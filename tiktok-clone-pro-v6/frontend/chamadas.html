@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chamadas fake</title>
+  <link rel="stylesheet" href="./styles/style.css" />
+</head>
+<body>
+  <section class="page-box">
+    <div class="page-header">
+      <h2>Chamadas fake</h2>
+      <button id="themeToggle" class="theme-btn">🌙</button>
+    </div>
+
+    <form id="chamadaForm" class="card">
+      <input type="text" id="chamadaPara" placeholder="ID do usuário destino" required />
+      <select id="tipoChamada" class="select-premium">
+        <option value="video">Vídeo</option>
+        <option value="audio">Áudio</option>
+      </select>
+      <button type="submit">Iniciar chamada fake</button>
+      <p id="msgChamada"></p>
+    </form>
+
+    <div id="listaChamadas" class="lista-usuarios"></div>
+  </section>
+
+  <script type="module" src="./scripts/chamadas.js"></script>
+</body>
+</html>
